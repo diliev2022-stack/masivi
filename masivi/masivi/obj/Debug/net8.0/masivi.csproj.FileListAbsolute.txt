@@ -1,0 +1,14 @@
+C:\Users\Student\Downloads\masivi\masivi\bin\Debug\net8.0\masivi.exe
+C:\Users\Student\Downloads\masivi\masivi\bin\Debug\net8.0\masivi.deps.json
+C:\Users\Student\Downloads\masivi\masivi\bin\Debug\net8.0\masivi.runtimeconfig.json
+C:\Users\Student\Downloads\masivi\masivi\bin\Debug\net8.0\masivi.dll
+C:\Users\Student\Downloads\masivi\masivi\bin\Debug\net8.0\masivi.pdb
+C:\Users\Student\Downloads\masivi\masivi\obj\Debug\net8.0\masivi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Downloads\masivi\masivi\obj\Debug\net8.0\masivi.AssemblyInfoInputs.cache
+C:\Users\Student\Downloads\masivi\masivi\obj\Debug\net8.0\masivi.AssemblyInfo.cs
+C:\Users\Student\Downloads\masivi\masivi\obj\Debug\net8.0\masivi.csproj.CoreCompileInputs.cache
+C:\Users\Student\Downloads\masivi\masivi\obj\Debug\net8.0\masivi.dll
+C:\Users\Student\Downloads\masivi\masivi\obj\Debug\net8.0\refint\masivi.dll
+C:\Users\Student\Downloads\masivi\masivi\obj\Debug\net8.0\masivi.pdb
+C:\Users\Student\Downloads\masivi\masivi\obj\Debug\net8.0\masivi.genruntimeconfig.cache
+C:\Users\Student\Downloads\masivi\masivi\obj\Debug\net8.0\ref\masivi.dll
